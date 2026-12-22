@@ -1,4 +1,4 @@
-const AD = 'savas-804ab7ad46', DOSYA = ['./', './oyun.webmanifest', './simge-180.png', './simge-192.png', './simge-512.png', './simge-genis-512.png'];
+const AD = 'savas-9f5994bc26', DOSYA = ['./', './oyun.webmanifest', './simge-180.png', './simge-192.png', './simge-512.png', './simge-genis-512.png'];
 self.addEventListener('install', (e) => e.waitUntil(caches.open(AD).then((c) => c.addAll(DOSYA.map((d) => new Request(d, { cache: 'reload' })))).then(() => self.skipWaiting())));
 self.addEventListener('activate', (e) => e.waitUntil(caches.keys().then((l) => Promise.all(l.filter((k) => k.startsWith('savas-') && k !== AD).map((k) => caches.delete(k)))).then(() => self.clients.claim())));
 self.addEventListener('fetch', (e) => {
