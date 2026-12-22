@@ -1,4 +1,4 @@
-# Savaş Tanrısı
+# Tanrı Katili
 
 Telefonda oynanan, çevrimdışı çalışan 3B hack and slash oyunu.
 
