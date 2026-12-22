@@ -1,0 +1,38 @@
+{
+ "id": "./",
+ "name": "Savaş Tanrısı",
+ "short_name": "Savaş Tanrısı",
+ "description": "Çevrimdışı oynanan, otomatik kombolu hack and slash.",
+ "lang": "tr",
+ "start_url": "./",
+ "scope": "./",
+ "display": "fullscreen",
+ "display_override": [
+  "fullscreen",
+  "standalone"
+ ],
+ "orientation": "portrait",
+ "background_color": "#0e0c28",
+ "theme_color": "#0e0c28",
+ "categories": [
+  "games"
+ ],
+ "icons": [
+  {
+   "src": "./simge-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "./simge-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "./simge-genis-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
